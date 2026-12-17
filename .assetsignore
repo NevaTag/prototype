@@ -1,0 +1,6 @@
+worker.js
+wrangler.jsonc
+_headers
+.assetsignore
+.git
+.wrangler
