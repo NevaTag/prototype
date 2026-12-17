@@ -51,7 +51,7 @@
         updateBannerVisibility();
       }
 
-      var buildUrl = ".";
+      var buildUrl = "Build";
       var loaderUrl = buildUrl + "/WEB.loader.js";
       var config = {
         arguments: [],
@@ -122,9 +122,18 @@
                 };
 
               }).catch((message) => {
-                alert(message);
+                console.error("Unity failed to start:", message);
+                unityShowBanner("Unity failed to start: " + message, "error");
               });
             };
+
+      script.onerror = () => {
+        unityShowBanner(
+          "Could not load the Unity loader: " + loaderUrl +
+          ". Check that the Build folder and WEB.loader.js exist.",
+          "error"
+        );
+      };
 
       document.body.appendChild(script);
 
