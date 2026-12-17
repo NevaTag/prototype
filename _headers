@@ -1,14 +1,11 @@
-/Build/*.framework.js.br
-  Content-Type: application/javascript
-  Content-Encoding: br
-  Cache-Control: no-transform
-
-/Build/*.wasm.br
-  Content-Type: application/wasm
-  Content-Encoding: br
-  Cache-Control: no-transform
-
-/Build/*.data.br
+/Build/*.framework.js.unityweb
   Content-Type: application/octet-stream
-  Content-Encoding: br
+  Cache-Control: no-transform
+
+/Build/*.wasm.unityweb
+  Content-Type: application/octet-stream
+  Cache-Control: no-transform
+
+/Build/*.data.unityweb
+  Content-Type: application/octet-stream
   Cache-Control: no-transform
